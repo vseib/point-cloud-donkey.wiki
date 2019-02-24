@@ -35,8 +35,9 @@ After running either of the above commands you will see two new files: `output_c
 
 * Run the following command from the `PointCloudDonkey` folder for testing (classification)
 ```
-./build/bin/eval_tool -d output_config.ism -o output_folder -p example_clouds/ism_test_cat.pcd \
-example_clouds/ism_test_horse.pcd example_clouds/ism_test_lioness.pcd example_clouds/ism_test_michael.pcd \
+./build/bin/eval_tool -d output_config.ism -o output_folder \ 
+-p example_clouds/ism_test_cat.pcd example_clouds/ism_test_horse.pcd \
+example_clouds/ism_test_lioness.pcd example_clouds/ism_test_michael.pcd \
 example_clouds/ism_test_wolf.pcd -g 0 1 2 3 4
 ```
 * The executable takes an input config file for testing (`-d`), a name for the output folder for logging (`-o`), a list of point clouds (`-p`) and a list of ground truth class labels in the same order as the provided point clouds (`-g`).

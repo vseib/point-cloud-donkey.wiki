@@ -8,6 +8,6 @@
 
 ## Quick Start
 
-Proceed to one of the following guides:
-* [Quick Start Using the Command Line](Quick_Start_Using_Command_Line)
-* [Quick Start Using the GUI]
+[Quick Start Using the Command Line](Quick_Start_Using_Command_Line)
+
+[Quick Start Using the GUI]

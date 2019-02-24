@@ -1,9 +1,8 @@
-## Quick Start
+# Quick Start Using the Command Line
 
-
-### Using the Command Line
 For this example I will use the executable `eval_tool` which is build from the code located in `PointCloudDonkey/src/eval_tool`. The `eval_tool` provides two interfaces: one that allows to specify the input data _as arguments_ on the command line and one that allows to specify _a file_ with input data.
-#### Training
+
+## Training
 1. Data as arguments
     * Run the following command from the `PointCloudDonkey` folder for training
     ```
@@ -22,8 +21,7 @@ For this example I will use the executable `eval_tool` which is build from the c
 
 After running either of the above commands you will see two new files: `output_config.ism` and `output_config.ismd`. The first file contains the parameters used for training and a reference to the second file. The second file is stored in binary format and contains all the data extracted from the dataset during training.
 
-
-#### Testing
+## Testing
 
 1. Data as arguments
     * Run the following command from the `PointCloudDonkey` folder for testing (classification)

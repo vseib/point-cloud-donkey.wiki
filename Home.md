@@ -2,4 +2,4 @@
 
 ## Installation Instructions
 
-[Ubuntu 14.04 LTS](Installation_Ubuntu_14_04_LTS)
+[Ubuntu 14.04 LTS](Installation_Ubuntu_14.04_LTS)

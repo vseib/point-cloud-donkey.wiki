@@ -11,15 +11,17 @@ For this example I will use the executable `eval_tool` which is build from the c
     * Run the following command from the `PointCloudDonkey` folder for training
     ```
         ./build/bin/eval_tool -t config/qs_input_config.ism -o output_config.ism  \
-        -m example_clouds/ism_train_cat.pcd example_clouds/ism_train_horse.pcd example_clouds/ism_train_lioness.pcd \
-        example_clouds/ism_train_michael.pcd example_clouds/ism_train_wolf.pcd -c 0 1 2 3 4
+        -m example_clouds/ism_train_cat.pcd example_clouds/ism_train_horse.pcd \
+        example_clouds/ism_train_lioness.pcd example_clouds/ism_train_michael.pcd \
+        example_clouds/ism_train_wolf.pcd -c 0 1 2 3 4
       ```
       * The executable takes an input config file for training (`-t`), a name for the output config file (`-o`), a list of point clouds (`-m`) and a list of class labels in the same order as the provided point clouds (`-c`).
       
 2. Data in a file (recommended interface)
     *  Run the following command from the `PointCloudDonkey` folder for training
     ```
-        ./build/bin/eval_tool -t config/qs_input_config.ism -o output_config.ism -f data/qs_train_list.txt
+        ./build/bin/eval_tool -t config/qs_input_config.ism -o output_config.ism \
+        -f data/qs_train_list.txt
       ```
    * As before, the executable takes an input config file for training (`-t`) and a name for the output config file (`-o`). However, the objects and corresponding class labels are specified inside a text file (`-f`).
 

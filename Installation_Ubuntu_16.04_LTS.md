@@ -9,7 +9,7 @@ Note: You need to have OpenCV 2.4 installed to be able to use this code with Ubu
          liblog4cxx10-dev libblitz0-dev
 
 #### Install PCL
-PointCloudDonkey requires at least PCL version 1.8.0. However, only PCL 1.7.2 is available in Ubuntu packages for 14.04. Therefore, PCL version 1.8.0 must be installed from source.
+PointCloudDonkey requires at least PCL version 1.8.0. However, only PCL 1.7.2 is available in Ubuntu packages for 16.04. Therefore, PCL version 1.8.0 must be installed from source.
 See the [official PCL instructions](http://www.pointclouds.org/documentation/tutorials/compiling_pcl_posix.php) or follow the steps below:
 * If you want to reproduce the classification results reported here, download PCL release 1.8.0 from [GitHub](https://github.com/PointCloudLibrary/pcl/releases), otherwise use PCL release 1.8.1
 * unpack the archive

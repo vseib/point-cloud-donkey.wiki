@@ -1,5 +1,9 @@
 # Quick Start Using the Command Line
 
+This guide shows how to use the software to classify isolated point clouds.
+* Download example point cloud objects from the [PCL repository](https://github.com/PointCloudLibrary/data/tree/master/tutorials) <br> (five files for training `ism_train_*.pcd` and five files for testing `ism_test_*.pcd`).
+* in the following steps I will assume that these files are downloaded and placed in the folder `PointCloudDonkey/example_clouds`.
+
 For this example I will use the executable `eval_tool` which is build from the code located in `PointCloudDonkey/src/eval_tool`. The `eval_tool` provides two interfaces: one that allows to specify the input data _as arguments_ on the command line and one that allows to specify _a file_ with input data.
 
 ## Training

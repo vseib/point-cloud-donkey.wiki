@@ -4,9 +4,9 @@ Note: You need to have OpenCV 2.4 installed to be able to use this code with Ubu
 
 #### Install Dependencies
 
-    sudo apt install cmake cmake-curses-gui libeigen3-dev libflann-dev libboost-all-dev libvtk5-dev \
-         libopencv-dev zlib1g-dev libjsoncpp-dev libgomp1 libblitz0-dev liblog4cxx10-dev \
-         libblitz0-dev
+    sudo apt install cmake cmake-curses-gui libeigen3-dev libflann-dev libboost-all-dev \
+         libvtk5-dev libopencv-dev zlib1g-dev libjsoncpp-dev libgomp1 libblitz0-dev \
+         liblog4cxx10-dev libblitz0-dev
 
 #### Install PCL
 PointCloudDonkey requires at least PCL version 1.8.0. However, only PCL 1.7.2 is available in Ubuntu packages for 14.04. Therefore, PCL version 1.8.0 must be installed from source.

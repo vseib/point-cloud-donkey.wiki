@@ -8,6 +8,7 @@ For this example I will use the executable `eval_tool` which is build from the c
 
 ## Training
 ### 1. Data as arguments
+
     * Run the following command from the `PointCloudDonkey` folder for training
     ```
         ./build/bin/eval_tool -t config/qs_input_config.ism -o output_config.ism  \
@@ -18,6 +19,7 @@ For this example I will use the executable `eval_tool` which is build from the c
       * The executable takes an input config file for training (`-t`), a name for the output config file (`-o`), a list of point clouds (`-m`) and a list of class labels in the same order as the provided point clouds (`-c`).
       
 ### 2. Data in a file (recommended interface)
+
     *  Run the following command from the `PointCloudDonkey` folder for training
     ```
         ./build/bin/eval_tool -t config/qs_input_config.ism -o output_config.ism \
@@ -30,6 +32,7 @@ After running either of the above commands you will see two new files: `output_c
 ## Testing
 
 ### 1. Data as arguments
+
     * Run the following command from the `PointCloudDonkey` folder for testing (classification)
     ```
         ./build/bin/eval_tool -d output_config.ism -o output_folder -p example_clouds/ism_test_cat.pcd \
@@ -39,6 +42,7 @@ After running either of the above commands you will see two new files: `output_c
       * The executable takes an input config file for testing (`-d`), a name for the output folder for logging (`-o`), a list of point clouds (`-p`) and a list of ground truth class labels in the same order as the provided point clouds (`-g`).
       
 ### 2. Data in a file (recommended interface)
+
     *  Run the following command from the `PointCloudDonkey` folder for testing (classification)
     ```
         ./build/bin/eval_tool -d output_config.ism -o output_folder -f data/qs_test_list.txt

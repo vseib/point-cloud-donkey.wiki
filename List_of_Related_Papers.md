@@ -2,12 +2,11 @@
 
 This page lists all publications related to this repository. If you are using this repository for academic work, please consider citing one of the following publications. If you are unsure what to cite, please choose the topmost of the listed papers.
 
-### Extended Pipeline
-The extended pipeline is the generic point cloud processing pipeline depicted in the image on top of this page including the orange and green steps marked with a red star.
-
-#### Boosting 3D Shape Classification with Global Verification and Redundancy-Free Codebooks
+### Boosting 3D Shape Classification with Global Verification and Redundancy-Free Codebooks
 * Paper introducing codebook cleaning and global verification
+* This extended pipeline is the generic point cloud processing pipeline depicted in the image on top of the Readme.md including the orange and green steps marked with a red star.
 * PDF: [Seib2019B3S](http://www.uni-koblenz.de/~agas/Documents/Seib2019B3S.pdf)
+
 ```
 @inproceedings{Seib2019B3S,
    author = {Seib, Viktor and Theisen, Nick and Paulus, Dietrich},

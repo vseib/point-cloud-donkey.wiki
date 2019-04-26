@@ -22,11 +22,10 @@ This page lists all publications related to this repository. If you are using th
 }
 ```
 
-### Short-SHOT Feature Descriptor
-This descriptor is a modification to the original SHOT descriptor [2]. In short: it is based on the number of points in a grid bin in contrast to the orientations of their normals.
+### A Low-Dimensional Feature Transform For Keypoint Matching and Classification of Point Clouds Without Normal Computation
 
-#### A LOW-DIMENSIONAL FEATURE TRANSFORM FOR KEYPOINT MATCHING AND CLASSIFICATION OF POINT CLOUDS WITHOUT NORMAL COMPUTATION
 * Paper introducing and evaluating the short version of the SHOT descriptor
+* This descriptor is a modification to the original SHOT descriptor [2]. In short: it is based on the number of points in a grid bin in contrast to the orientations of their normals.
 * PDF: [Seib2018ALF](http://www.uni-koblenz.de/~agas/Documents/Seib2018ALF.pdf)
 ```
 @inproceedings{Seib2018ALF,

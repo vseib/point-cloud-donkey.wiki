@@ -39,11 +39,9 @@ This page lists all publications related to this repository. If you are using th
 }
 ```
 
-### Base Pipeline
-The base pipeline is the generic point cloud processing pipeline depicted in the image on top of this page excluding all steps marked with a red star.
-
-#### Pose Estimation and Shape Retrieval with Hough Voting in a Continuous Voting Space
+### Pose Estimation and Shape Retrieval with Hough Voting in a Continuous Voting Space
 * Paper presenting additional experiments and modifications to the base pipeline
+* The base pipeline is the generic point cloud processing pipeline depicted in the image on top of the ReadMe.md excluding all steps marked with a red star.
 * PDF: [Seib2015PEA](http://www.uni-koblenz.de/~agas/Documents/Seib2015PEA.pdf)
 ```
 @inproceedings{Seib2015PEA,
@@ -60,7 +58,7 @@ The base pipeline is the generic point cloud processing pipeline depicted in the
 }
 ```
 
-#### Implicit Shape Models For 3D Shape Classification With a Continuous Voting Space
+### Implicit Shape Models For 3D Shape Classification With a Continuous Voting Space
 * Paper with the original publication of a 3D ISM and a continuous voting space
 * PDF: [Seib2015ISM](http://www.uni-koblenz.de/~agas/Documents/Seib2015ISM.pdf)
 ```

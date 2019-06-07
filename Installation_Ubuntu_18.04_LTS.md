@@ -10,9 +10,9 @@ Note: You need to have OpenCV 3.2 or higher installed to be able to use this cod
 
 #### Install Dependencies
 
-    sudo apt install cmake cmake-curses-gui libeigen3-dev libflann-dev libboost-all-dev \
+    sudo apt install cmake build-essential cmake-curses-gui libeigen3-dev libflann-dev libboost-all-dev \
          libvtk6-dev libproj-dev libopencv-dev zlib1g-dev libjsoncpp-dev libgomp1 \
-         liblog4cxx10-dev libblitz0-dev
+         liblog4cxx-dev 
 
 #### Install PCL
 PointCloudDonkey requires at least PCL version 1.8.0. However, only PCL 1.7.2 is available in Ubuntu packages for 16.04. Therefore, PCL version 1.8.0 must be installed from source.

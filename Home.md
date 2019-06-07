@@ -6,6 +6,8 @@
 
 [Ubuntu 16.04 LTS](Installation_Ubuntu_16.04_LTS)
 
+[Ubuntu 18.04 LTS](Installation_Ubuntu_18.04_LTS)
+
 ## Quick Start
 
 [Quick Start Using the Command Line](Quick_Start_Using_Command_Line)

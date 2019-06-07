@@ -2,6 +2,13 @@
 
 Note: You need to have OpenCV 2.4 installed to be able to use this code with Ubuntu 14. If you have different versions installed, make sure that `cmake` finds the OpenCV version 2.4 (I recommend using `ccmake` to configure paths).
 
+#### Clone
+
+In order to use this repository with Ubuntu 14, you need to checkout the tag u16cv2.
+```
+    git clone -b u16cv2 git@github.com:vseib/PointCloudDonkey.git
+```
+
 #### Install Dependencies
 
     sudo apt install cmake cmake-curses-gui libeigen3-dev libflann-dev libboost-all-dev \

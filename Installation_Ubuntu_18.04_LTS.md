@@ -15,19 +15,20 @@ Note: You need to have OpenCV 3.2 or higher installed to be able to use this cod
          liblog4cxx-dev 
 
 #### Install PCL
-PointCloudDonkey requires at least PCL version 1.8.0. However, only PCL 1.7.2 is available in Ubuntu packages for 16.04. Therefore, PCL version 1.8.0 must be installed from source.
+PointCloudDonkey requires at least PCL version 1.8.0. PCL Version 1.8.1 is available in Ubuntu packages for 18.04. 
+
+    sudo apt install libpcl-dev
+
+If you want to use all features available in PointCloudDonkey (which is absolutely optional) you must install PCL 1.9.1 from source.
 See the [official PCL instructions](http://www.pointclouds.org/documentation/tutorials/compiling_pcl_posix.php) or follow the steps below:
-* If you want to reproduce the classification results reported here, download PCL release 1.8.0 from [GitHub](https://github.com/PointCloudLibrary/pcl/releases), otherwise use PCL release 1.8.1
+* Download PCL release 1.9.1 from [GitHub](https://github.com/PointCloudLibrary/pcl/releases)
 * unpack the archive
 ```
-    tar xvfj pcl-pcl-1.8.0.tar.gz
+    tar xvfj pcl-pcl-1.9.1.tar.gz
 ```
-* fix a bug in SHOT initialization
-  * open the file `pcl-pcl-1.8.0/features/include/pcl/features/shot.h`
-  * change line 97 to be `maxAngularSectors_ (32),`
 * execute the following commands:
 ``` 
-    cd pcl-pcl-1.8.0 && mkdir build && cd build
+    cd pcl-pcl-1.9.1 && mkdir build && cd build
     cmake -DCMAKE_BUILD_TYPE=Release ..
     make -j4
     sudo make -j4 install

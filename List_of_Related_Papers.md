@@ -1,6 +1,6 @@
 # List of all Papers related to this Repository
 
-![Visualization of the Pipeline](https://raw.githubusercontent.com/vseib/PointCloudDonkey/master/images/complete_pipeline.png)
+![Visualization of the Pipeline](https://raw.githubusercontent.com/vseib/point-cloud-donkey/master/images/complete_pipeline.png)
 
 This page lists all publications related to this repository. If you are using this repository for academic work, please consider citing one of the following publications. If you are unsure what to cite, please choose the topmost of the listed papers.
 

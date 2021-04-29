@@ -6,7 +6,7 @@ Note: You need to have OpenCV 2.4 installed to be able to use this code with Ubu
 
 In order to use this repository with Ubuntu 16, you need to checkout the tag u16cv2.
 ```
-    git clone git@github.com:vseib/PointCloudDonkey.git && cd PointCloudDonkey && git checkout u16cv2
+    git clone git@github.com:vseib/point-cloud-donkey.git && cd point-cloud-donkey && git checkout u16cv2
 ```
 
 #### Install Dependencies
@@ -16,7 +16,7 @@ In order to use this repository with Ubuntu 16, you need to checkout the tag u16
          liblog4cxx10-dev libblitz0-dev
 
 #### Install PCL
-PointCloudDonkey requires at least PCL version 1.8.0. However, only PCL 1.7.2 is available in Ubuntu packages for 16.04. Therefore, PCL version 1.8.0 must be installed from source.
+point-cloud-donkey requires at least PCL version 1.8.0. However, only PCL 1.7.2 is available in Ubuntu packages for 16.04. Therefore, PCL version 1.8.0 must be installed from source.
 See the [official PCL instructions](http://www.pointclouds.org/documentation/tutorials/compiling_pcl_posix.php) or follow the steps below:
 * If you want to reproduce the classification results reported here, download PCL release 1.8.0 from [GitHub](https://github.com/PointCloudLibrary/pcl/releases), otherwise use PCL release 1.8.1
 * unpack the archive
@@ -35,13 +35,13 @@ See the [official PCL instructions](http://www.pointclouds.org/documentation/tut
 ```
 #### Optionally: Install VCG Library
 You can find instructions for installation on the [VCG Library webpage](http://vcg.isti.cnr.it/vcglib/). To include VCG in the compilation process
-* open the file `PointCloudDonkey/src/implicit_shape_model/CMakeLists.txt`
+* open the file `point-cloud-donkey/src/implicit_shape_model/CMakeLists.txt`
 * go to line 8 and set the `USE_VCG` flag to `true`
 #### Compiling
 Execute the following commands to compile the framework:
 ``` 
-    cd PointCloudDonkey && mkdir build && cd build
+    cd point-cloud-donkey && mkdir build && cd build
     cmake ../src
     make -j4
 ```
-The binaries will be placed in the folder `PointCloudDonkey/build/bin`.
+The binaries will be placed in the folder `point-cloud-donkey/build/bin`.

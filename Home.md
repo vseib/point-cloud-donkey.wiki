@@ -17,7 +17,7 @@
 
 [Quick Start Using the Command Line](Quick_Start_Using_Command_Line)
 
-[Quick Start Using the GUI]
+[Quick Start Using the GUI](Quick_Start_Using_GUI)
 
 ## Citing
 

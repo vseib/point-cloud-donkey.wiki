@@ -16,7 +16,7 @@ This is just a quick start example with the `training_gui`. For a detailed docum
 ./build/bin/training_gui
 ```
 * You will see an application window similar to this
-![alt text](https://github.com/vseib/point-cloud-donkey/images/training_gui.png "Training GUI Window")
+![alt text](https://github.com/vseib/point-cloud-donkey/blob/master/images/training_gui.png "Training GUI Window")
 * Click the button `Load Train Config` which is located on the right in the `Training` button group
 * This button corresponds to the `-t` argument of the command line interface
 * In the file dialog select the file `point-cloud-donkey/config/qs_input_config.ism` to load the config
@@ -70,7 +70,7 @@ example_clouds/ism_test_wolf.pcd    4
 * For the sake of this example, make sure that all checkboxes on the lower right are cleared except for `Show Results`
 * We proceed by clicking `Load Scene` and selecting the file `example_clouds/ism_test_cat.pcd`
 * The point cloud of the cat will appear in the application window (you might need to zoom out using the mouse wheel)
-![alt text](https://github.com/vseib/point-cloud-donkey/images/training_gui_detection_example.png "Training GUI window with loaded cat cloud")
+![alt text](https://github.com/vseib/point-cloud-donkey/blob/master/images/training_gui_detection_example.png "Training GUI window with loaded cat cloud")
 * Now click `Detect` and many different bounding boxes will appear in the window
 * Meanwhile you should see an output similar to this in the console:
 ```
@@ -87,7 +87,7 @@ example_clouds/ism_test_wolf.pcd    4
 * Also note that the top result (cat) has 13 votes, while the second result has only 2
 * Next enter any number between 3 and 13 in the text field labeled `Min Votes:` in the lower right corner
 * After clicking the `Detect` button again the visualization is much nicer
-![alt text](https://github.com/vseib/point-cloud-donkey/images/training_gui_detection_example_box.png "Training GUI window with loaded cat cloud and bounding box")
+![alt text](https://github.com/vseib/point-cloud-donkey/blob/master/images/training_gui_detection_example_box.png "Training GUI window with loaded cat cloud and bounding box")
 * You can preceed by using other point clouds for classification
 
 

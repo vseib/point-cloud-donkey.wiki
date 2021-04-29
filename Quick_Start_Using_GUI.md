@@ -35,7 +35,6 @@ example_clouds/ism_train_horse.pcd   1
 example_clouds/ism_train_lioness.pcd 2
 example_clouds/ism_train_michael.pcd 3
 example_clouds/ism_train_wolf.pcd    4
-
 ```
 * After adding all objects, click `Train ISM`
 * When training is finished some bounding boxes will appear in the application window, ignore them for now ;)
@@ -61,7 +60,6 @@ example_clouds/ism_test_horse.pcd   1
 example_clouds/ism_test_lioness.pcd 2
 example_clouds/ism_test_michael.pcd 3
 example_clouds/ism_test_wolf.pcd    4
-
 ```
 * Selecting any of these files and clicking `Detect` should yield the given ground truth class ID as result
 * Important: the class ID is only displayed on the command line, but not in the application window

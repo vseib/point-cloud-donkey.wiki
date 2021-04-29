@@ -88,6 +88,6 @@ example_clouds/ism_test_wolf.pcd    4
 * Next enter any number between 3 and 13 in the text field labeled `Min Votes:` in the lower right corner
 * After clicking the `Detect` button again the visualization is much nicer
 ![alt text](https://github.com/vseib/point-cloud-donkey/blob/master/images/training_gui_detection_example_box.png "Training GUI window with loaded cat cloud and bounding box")
-* You can preceed by using other point clouds for classification
+* You can proceed by using other point clouds for classification
 
 

@@ -2,11 +2,11 @@
 
 In the default setting, after compilation this framework provides the following tools. Click on each of the links for a detailed description and documentation.
 
-(eval_tool)[Documentation_Eval_Tool]
-
-(eval_tool_detection)[Documentation_Eval_Tool_Detection]
-
-
+[eval_tool](Documentation_Eval_Tool)
+[eval_tool_detection](Documentation_Eval_Tool_Detection)
+[training_gui](Documentation_Training_GUI)
+[model_gui](Documentation_Model_GUI)
+[ground_truth_gui](Documentation_GT_GUI)
 
 ### Preparing Point Clouds
 

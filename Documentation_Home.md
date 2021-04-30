@@ -13,7 +13,11 @@ In the default setting, after compilation this framework provides the following 
 
 ### Preparing Point Clouds
 
-TODO
+In many cases data sets are provided as meshes or as pairs of RGB and depth images. On the following pages I describe the steps and provide the tools I used to convert the data sets to be used with this framework.
+
+|Data Set|URL|Description|
+|---|---|---|
+|TODO|||
 
 ### Preparing a File List
 

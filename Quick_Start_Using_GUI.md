@@ -83,7 +83,7 @@ example_clouds/ism_test_wolf.pcd    4
 [13:03:13] INFO: maximum 4, class: 4, weight: 0.0592346, instance: 4 (0.0592346), num votes: 1
 [13:03:13] INFO: detected 5 maxima
 ```
-* These are all detection hypothesis in descending order of confidece
+* These are all detection hypotheses in descending order of confidence
 * You will note that class ID 0 is the top result which shows that the cat was classified correctly
 * Also note that the top result (cat) has 13 votes, while the second result has only 2
 * Next enter any number between 3 and 13 in the text field labeled `Min Votes:` in the lower right corner

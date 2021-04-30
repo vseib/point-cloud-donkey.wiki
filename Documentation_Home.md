@@ -21,12 +21,12 @@ In many cases data sets are provided as meshes or as pairs of RGB and depth imag
 
 ### Preparing a File List
 
-Apart from a config file, a file with a list of point clouds for training/classification/detection needs to be provided for many of the tools. Read how to [prepare a file list](Documentation_File_List) for the different formats required by this framework.
+Apart from a config file, a file with a list of point clouds for training/classification/detection needs to be provided for many of the tools. Read how to [prepare a file list](Documentation_File_List) for the different tasks supported by this framework.
 
 ### Preparing a Config File
 
-TODO
+A config file is a collection of all parameters supported by this framework. Such a file is needed for training/classification/detection. The following wiki page is a short introduction to the most [important parameters](Documentation_Config_File_Short_Introduction).
 
 ### Detailed Config File Documentation
 
-TODO
+Consult this page for a [complete documentation](Documentation_Config_File_Complete) of all config file parameters.

@@ -49,6 +49,7 @@ example_clouds/ism_train_wolf.pcd    4
 ./build/bin/training_gui
 ```
 * Click the button `Load ISM` which is located on the right in the `Detection` button group
+* Important: If you did not close the application after training, you still need to click `Load ISM` and select the trained model
 * Select the previously trained ISM model (e.g. `quick_start_example.ism`)
 * This button corresponds to the `-d` argument of the command line interface 
 * Each file for classification has to be loaded manually using the button `Load Scene`

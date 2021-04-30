@@ -4,11 +4,11 @@ In the default setting, after compilation this framework provides the following 
 
 | Tool and Link  | Short Description |
 | ---  | ---    |
-|[eval_tool](Documentation_Eval_Tool)| ---    |
-|[eval_tool_detection](Documentation_Eval_Tool_Detection)| ---    |
-|[training_gui](Documentation_Training_GUI)| ---    |
-|[model_gui](Documentation_Model_GUI)| ---    |
-|[ground_truth_gui](Documentation_GT_GUI)| ---    |
+|[eval_tool](Documentation_Eval_Tool)| Train and evaluate point cloud classification data sets |
+|[eval_tool_detection](Documentation_Eval_Tool_Detection)| Train and evaluate detection data sets with point clouds |
+|[training_gui](Documentation_Training_GUI)| Visualization tool that allows training (with limited functionality) |
+|[model_gui](Documentation_Model_GUI)| TODO |
+|[ground_truth_gui](Documentation_GT_GUI)| TODO |
 
 ### Preparing Point Clouds
 

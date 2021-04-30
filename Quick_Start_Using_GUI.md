@@ -7,7 +7,7 @@ This guide shows how to use the software to classify isolated point clouds.
 For this example I will use the executable `training_gui` which is build from the code located in `point-cloud-donkey/src/training_gui`.
 Please note that the `training_gui` is not a full replacement for the command line interface of the `eval_tool`, but rather serves as means of visualization of various algorithm steps.
 
-This is just a quick start example with the `training_gui`. For a detailed documentation please refer to [Training GUI Tool Documentation](https://github.com/vseib/point-cloud-donkey/wiki/Training_GUI_Tool_Documentation).
+This is just a quick start example with the `training_gui`. For a detailed documentation please refer to [Training GUI Tool Documentation](https://github.com/vseib/point-cloud-donkey/wiki/Documentation_Training_GUI).
 
 ## Training
      

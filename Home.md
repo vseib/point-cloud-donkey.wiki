@@ -3,6 +3,7 @@
 ## Installation Instructions
 
 [Ubuntu 20.04 LTS](Installation_Ubuntu_20.04_LTS)
+[Older Ubuntu Versions](Installation_Ubuntu_Older)
 
 ### Older Ubuntu Versions
 
